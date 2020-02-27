@@ -1,4 +1,4 @@
-# Páginas
+### Menú
 
 [Descripción del proyecto](https://github.com/openECOE/openECOE-WebUI-ng/wiki/Descripci%C3%B3n-del-proyecto)
 
