@@ -21,11 +21,11 @@ Dos opciones:
 
 Para acceder a este menú haremos click en el icono de menú junto al logotipo de la aplicación:
 
-<img src="https://drive.google.com/a/goumh.umh.es/file/d/1YBlWnx3LzerTL6lQRusP3o4ugNYy2Hjt/view?usp=sharing">
+![](images/menu.png)
 
 dónde se desplegará el menú con ambas opciones:
 
-![](https://drive.google.com/a/goumh.umh.es/file/d/1-IIo5sRFByhSFUc18DpukdUPcXFPQhp_/view?usp=sharing)
+![](images/menu_desplegado.png)
 
 
 ## Menú Usuario
@@ -35,7 +35,7 @@ Dos opciones:
 - Acceder a los **Ajustes** del usuario o Panel de Control
 - **Cerrar sesión**
 
-![](https://drive.google.com/a/goumh.umh.es/file/d/1RJcoDwq8UEeLue76oe9MnH0UJ2Cbf866/view?usp=sharing)
+![](images/menu_user.png)
 
 
 ## Submenú ECOE
@@ -54,4 +54,4 @@ Tres opciones:
 
 - ### **Cronómetros**
 
-<img src="https://drive.google.com/open?id=1XwNJNHZeI_VAeV1fIJuHTiHODgoVevC4">
+![](images/submenu_ecoe.png)

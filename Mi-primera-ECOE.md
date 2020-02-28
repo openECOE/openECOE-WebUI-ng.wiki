@@ -7,23 +7,23 @@ Guía de pasos para la gestión de una ECOE.
 
 Si no se está logado, indicar usuario y contraseña y logarse:
 
-<img src="./images/i3.png" width="80%">
+![](images/login.png)
 
 ## Paso 2. Acceder a mi listado de ECOES.
 
 Seleccionar la opción 'ECOES' del menú de la aplicación. Esto te mostrará el listado de tus ECOES (al logarse le llevará automáticamente):
 
-<img src="./images/i5.png" width="80%">
+![](images/listado_ecoes.png)
 
 ## Paso 3. Crear mi primera ECOE.
 
 Clicamos en el botón de añadir 'Nueva ECOE':
 
-<img src="./images/i6.png" width="60%">
+![](images/add_ecoe.png)
 
 Se nos mostrará un formulario lateral donde podremos introducir el nombre identificativo que queramos poner a nuestra ECOE:
 
-<img src="./images/i7.png" width="60%">
+![](images/name_ecoe.png)
 
 Una vez hecho esto, clicamos en 'Aceptar' para crear y guardar nuestra ECOE.
 
@@ -32,13 +32,13 @@ Una vez hecho esto, clicamos en 'Aceptar' para crear y guardar nuestra ECOE.
 
 Desde el listado de ECOES, clicar en el botón de 'Menú' de la ECOE a acceder:
 
-<img src="./images/i8.png" width="60%">
+![](images/submenu_ecoe_btn.png)
 
 ## Paso 5. Configurar los elementos de la ECOE.
 
 Nos mostrará la página de información de la ECOE en la opción 'Configuración' del submenú de ECOE. Como se pude ver, inicialmente no existe ningún elemento configurado:
 
-<img src="./images/i9.png" width="60%">
+![](images/info_ecoe.png)
 
 En este punto, deberemos ir configurando paso a pasa cada uno de los elementos de la ECOE.
 
@@ -62,11 +62,15 @@ Recordemos, **¡IMPORTANTE!**:
 
 Hacemos clic en el botón 'Configurar' de Áreas, que inicialmente es el único habilitado, y accederemos a su página de configuración:
 
-<img src="./images/i10.png" width="60%">
+![](images/areas.png)
 
 Como vemos en la imagen podemos añadir tantas áreas como deseemos y sólo es necesario añadir el nombre del área y asignar un código de identificación.
 
+![](images/add_area.png)
+
 También existe la opción de importarlas mediante fichero.
+
+![](images/config_areas.png)
 
 
 ### 2. Estaciones
@@ -76,19 +80,34 @@ En el ECOE existen 3 tipos de estaciones:
 2. De **silla o banco**: donde el estudiante interpreta estudios de laboratorio o gabinete y establece un diagnóstico y el posible tratamiento.
 3. Con **simuladores o maniquíes**: donde habitualmente se evalúan competencias instrumentales o procedimientos, estando presente un evaluador que valora el desempeño del alumno.
 
+![](images/estaciones.png)
+
 Como vemos en la imagen de nuevo podemos añadir tantas estaciones como deseemos y sólo es necesario añadir el nombre del área y asignar un código de identificación.
 
-<img src="./images/i11.png" width="60%">
+![](images/add_estacion.png)
 
 También existe la opción de importarlas.
 
-En este punto se puden incluir bloques de preguntas y preguntas de tres tipos: respuesta única, respuesta múltiple o rango de valores.
+![](images/config_estaciones.png)
 
-<img src="./images/i12.png" width="60%">
+En este punto se puden incluir bloques de preguntas y preguntas de tres tipos: respuesta única, respuesta múltiple o rango de valores. Solo será necesario hacer click sobre el nombre de la estación en el listado.
+
+![](images/click_estaciones.png)
+
+Vemos el listado de bloques de preguntas y sus preguntas asociadas, inicialmente vacío:
+
+![](images/bloques_preguntas.png)
+
+De nuevo podemos importar los bloques de preguntas con sus preguntas asociadas o crearlas desde la interfaz de usuario:
+
+![](images/add_preguntas.png)
+
+![](images/add_preguntas_ui.png)
 
 Finalmente podremos ver el resumen:
 
-<img src="./images/i15.png" width="60%">
+![](images/resumen_bloques.png)
+![](images/resumen_preguntas.png)
 
 Notar que el tipo de preguntas se describen tal que:
 
@@ -104,20 +123,30 @@ El tiempo para cada una de las estaciones suele ser de entre 10 y 15 minutos y c
 
 Este cronometraje estará configurado en fases:
 
-<img src="./images/i18.png" width="60%">
+![](images/add_fase_btn.png)
+![](images/add_fase.png)
 
 Y cada fase dispondrá de una serie de eventos de aviso:
 
-<img src="./images/i22.png" width="60%">
+![](images/add_evento_btn.png)
+![](images/add_evento.png)
 
 El resumen de este cronometraje se muestra en la siguiente imagen, configurado con dos fases (descanso y evaluación) y sus respectivos eventos:
 
-<img src="./images/i23.png" width="60%">
+![](images/fases_eventos.png)
 
 
 ### 4. Estudiantes
 
 Como en los casos anteriores, se podrán crear Alumnos indicando su email, nombre, apellidos y DNI o importarlo mediante fichero.
+
+![](images/add_estudiantes.png)
+
+![](images/add_estudiante.png)
+
+Finalmente, contamos con el listado de alumnos el cual, como en el resto de casos, podrá ser editado:
+
+![](images/estudiantes.png)
 
 
 ### 5. Planificador
@@ -126,7 +155,7 @@ El planificador nos permitirá distribuir en número de ruedas a nuestros estudi
 
 La aplicación además nos permite una asignación automática de alumnos.
 
-<img src="./images/i23.png" width="60%">
+![](images/planificador.png)
 
 Un ejemplo:
 
@@ -137,40 +166,50 @@ Podemos, por ejemplo, distribuir por turnos decidiendo cuantas ruedas realizarem
 
 Para esto debemos crear los turnos:
 
-<img src="./images/i25.png" width="60%">
+![](images/add_turno.png)
 
-Las ruedas:
+Las rondas:
 
-<img src="./images/i26.png" width="60%">
+![](images/add_ronda.png)
 
 Y asignar estudiantes:
 
-<img src="./images/i27.png" width="60%">
-<img src="./images/i28.png" width="60%">
-
+![](images/add_alumnos_planner.png)
+![](images/planificacion.png)
 
 ## Paso 6. Iniciar ECOE.
 
 Desde la opción 'Cronómetros' del submenú de ECOE podemos gestionar el cronometraje. Para esto previamente se deberá publicar la ECOE (para más información ver el **Paso 8**).
 
+![](images/cronometros_publish.png)
+
 Una vez se ha publicado la ECOE, sus cronómetros estarán cargados y se podrá:
 
 - Iniciar la ECOE
-- Puasar la ECOE
+- Pausar la ECOE
 - Continuar la ECOE, tras pausarlar
 - Detener la ECOE **¡IMPORTANTE!** Tras detenarla no se podrá recuperar el cronometraje y se empezará de nuevo
 - Para alguna de las ruedas
 - Contiar, tras parar, alguna de las ruedas
 
+![](images/cronometros.png)
+
 ## Paso 7. Evaluar ECOE.
 
 Desde la opción 'Evaluación' del submenú de ECOE podemos evaluar la ECOE. Inicialmente deberemos, por pasos:
 1. Seleccionar fecha
+![](images/evaluacion_fecha.png)
 2. Seleccionar rueda
+![](images/evaluacion_rueda.png)
 3. Seleccionar estación
+![](images/evaluacion_estacion.png)
 4. Seleccionar turno
+![](images/evaluacion_turno.png)
 
 Con esto, nos apareceran los alumnos a evaluar y podremos evaluarlos.
+
+![](images/evaluacion.png)
+
 
 ## Paso 8. Estados ECOE.
 
@@ -180,4 +219,12 @@ Nuestra ECOE pasará por 3 **ESTADOS**:
 2. Publicada
 3. Archivada
 
-Estos tres estados pueden gestionarse o bien desde la 'Configuración' de la ECOE o bien desde la opción de 'Cronómetros' de la ECOE.
+Estos tres estados pueden gestionarse o bien desde la 'Configuración' de la ECOE:
+
+![](images/config_publish.png)
+![](images/config_draft.png)
+
+O bien desde la opción de 'Cronómetros' de la ECOE:
+
+![](images/cronometros_publish.png)
+![](images/cronometros_draft.png)
