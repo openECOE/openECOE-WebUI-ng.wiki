@@ -1,5 +1,3 @@
-# Descripción Interfaz openECOE
-
 La interfaz, actualmente, está compuesta por tres menús:
 
 - Menú de aplicación
