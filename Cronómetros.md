@@ -1,5 +1,3 @@
-# Cronómetros
-
 Desde el menú de la apliación se podrá acceder a la información de los cronómetros. 
 
 ![](images/outsiders.png)
