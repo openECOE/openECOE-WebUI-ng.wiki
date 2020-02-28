@@ -42,6 +42,8 @@ Dos opciones:
 
 Tres opciones:
 
+![](images/submenu_ecoe.png)
+
 - ### **Configuración**
     Información de la ECOE y sus elementos de configuración:
     1. **Áreas**.
@@ -53,5 +55,3 @@ Tres opciones:
 - ### **Evaluación**
 
 - ### **Cronómetros**
-
-![](images/submenu_ecoe.png)
