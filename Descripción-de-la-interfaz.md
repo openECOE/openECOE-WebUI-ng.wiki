@@ -54,4 +54,4 @@ Tres opciones:
 
 - ### **Cronómetros**
 
-![](https://drive.google.com/a/goumh.umh.es/file/d/1XwNJNHZeI_VAeV1fIJuHTiHODgoVevC4/view?usp=sharing)
+![](https://drive.google.com/open?id=1XwNJNHZeI_VAeV1fIJuHTiHODgoVevC4)
