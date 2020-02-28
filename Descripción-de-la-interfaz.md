@@ -54,4 +54,4 @@ Tres opciones:
 
 - ### **Cronómetros**
 
-![](https://drive.google.com/open?id=1XwNJNHZeI_VAeV1fIJuHTiHODgoVevC4)
+<img src="https://drive.google.com/open?id=1XwNJNHZeI_VAeV1fIJuHTiHODgoVevC4">
