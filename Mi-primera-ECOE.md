@@ -1,5 +1,3 @@
-# Mi primera ECOE
-
 Guía de pasos para la gestión de una ECOE.
 
 
