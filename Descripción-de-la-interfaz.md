@@ -19,13 +19,13 @@ Dos opciones:
 
     Listado de cronómetros de ECOES cargados. Para visualizar estos cronómetros, **NO será necesario estar logado** sino que es de acceso **público**.
 
-Para acceder a este menú haremos click en el logotipo de la aplicación:
+Para acceder a este menú haremos click en el icono de menú junto al logotipo de la aplicación:
 
-<img src="./images/i1.png" width="80%">
+![](https://drive.google.com/a/goumh.umh.es/file/d/1YBlWnx3LzerTL6lQRusP3o4ugNYy2Hjt/view?usp=sharing)
 
 dónde se desplegará el menú con ambas opciones:
 
-<img src="./images/i2.png" width="80%">
+![](https://drive.google.com/a/goumh.umh.es/file/d/1-IIo5sRFByhSFUc18DpukdUPcXFPQhp_/view?usp=sharing)
 
 
 ## Menú Usuario
@@ -35,7 +35,7 @@ Dos opciones:
 - Acceder a los **Ajustes** del usuario o Panel de Control
 - **Cerrar sesión**
 
-<img src="./images/i4.png" width="80%">
+![](https://drive.google.com/a/goumh.umh.es/file/d/1RJcoDwq8UEeLue76oe9MnH0UJ2Cbf866/view?usp=sharing)
 
 
 ## Submenú ECOE
@@ -53,3 +53,5 @@ Tres opciones:
 - ### **Evaluación**
 
 - ### **Cronómetros**
+
+![](https://drive.google.com/a/goumh.umh.es/file/d/1XwNJNHZeI_VAeV1fIJuHTiHODgoVevC4/view?usp=sharing)
