@@ -21,7 +21,7 @@ Dos opciones:
 
 Para acceder a este menú haremos click en el icono de menú junto al logotipo de la aplicación:
 
-![](https://drive.google.com/a/goumh.umh.es/file/d/1YBlWnx3LzerTL6lQRusP3o4ugNYy2Hjt/view?usp=sharing)
+<img src="https://drive.google.com/a/goumh.umh.es/file/d/1YBlWnx3LzerTL6lQRusP3o4ugNYy2Hjt/view?usp=sharing">
 
 dónde se desplegará el menú con ambas opciones:
 
