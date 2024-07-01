@@ -175,6 +175,20 @@ Y asignar estudiantes:
 ![](images/add_alumnos_planner.png)
 ![](images/planificacion.png)
 
+### 6. Evaluadores
+
+Esta opción nos permite asignar estaciones a los evaluadores, otorgándoles a estos los permisos necesarios para que las evaluen.
+
+Nuevamente se pueden añadir desde la interfaz o importarlos desde un fichero.
+
+> Los usuarios deben ser creados previamente desde el panel de control y asignarle el rol de **evaluador**
+
+![](images/add_evaluators.png)
+
+También podremos editar las estaciones que están asignadas al evaluador, puediendo añadir o quitar.
+
+![](images/edit_evaluators.png)
+
 ## Paso 6. Iniciar ECOE.
 
 Desde la opción 'Cronómetros' del submenú de ECOE podemos gestionar el cronometraje. Para esto previamente se deberá publicar la ECOE (para más información ver el **Paso 8**).
